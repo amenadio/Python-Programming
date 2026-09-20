@@ -1,0 +1,6 @@
+M1 Assignment: Python Setup and First Script
+
+>>> print ("My name is Amen and I'm learning Python")
+My name is Amen and I'm learning Python
+>>> 1+1
+2
